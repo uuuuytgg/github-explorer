@@ -2,18 +2,18 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-11-28T18:41:16.010Z",
+  "updated": "2026-11-29T00:00:02.002Z",
   "count": 1,
   "repos": [
     {
       "fullName": "mjmirza/app-store-compliance",
       "owner": "mjmirza",
       "name": "app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "avatarUrl": "https://github.com/mjmirza.png",
-      "stars": 8436,
-      "forks": 655,
+      "stars": 8594,
+      "forks": 692,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
