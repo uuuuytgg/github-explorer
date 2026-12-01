@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:03:51.749Z",
+  "updated": "2026-12-01T04:38:23.837Z",
   "categories": {
     "trending": {
       "label": "热门趋势",
@@ -24,7 +24,7 @@
     "tools": {
       "label": "开发工具",
       "icon": "🛠",
-      "count": 8
+      "count": 7
     },
     "mobile": {
       "label": "移动开发",
