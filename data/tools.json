@@ -2,8 +2,8 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-02T18:10:15.323Z",
-  "count": 7,
+  "updated": "2026-12-03T19:28:31.731Z",
+  "count": 8,
   "repos": [
     {
       "fullName": "obra/superpowers",
@@ -12,8 +12,8 @@
       "description": "An agentic skills framework &amp; software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://github.com/obra.png",
-      "stars": 331244,
-      "forks": 29641,
+      "stars": 332147,
+      "forks": 29716,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "avatarUrl": "https://github.com/HKUDS.png",
-      "stars": 69838,
-      "forks": 6554,
+      "stars": 70437,
+      "forks": 6609,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,10 +38,23 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "avatarUrl": "https://github.com/cathrynlavery.png",
-      "stars": 77735,
-      "forks": 5422,
+      "stars": 78475,
+      "forks": 5456,
       "todayStars": 0,
       "language": "HTML",
+      "topics": []
+    },
+    {
+      "fullName": "mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "avatarUrl": "https://github.com/mvanhorn.png",
+      "stars": 80137,
+      "forks": 7375,
+      "todayStars": 0,
+      "language": "Python",
       "topics": []
     },
     {
@@ -51,8 +64,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "avatarUrl": "https://github.com/google-labs-code.png",
-      "stars": 15612,
-      "forks": 1855,
+      "stars": 16061,
+      "forks": 1841,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,8 +77,8 @@
       "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "avatarUrl": "https://github.com/mjmirza.png",
-      "stars": 10505,
-      "forks": 875,
+      "stars": 10908,
+      "forks": 888,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -77,8 +90,8 @@
       "description": "The open-source agent for CI/CD reliability.",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "avatarUrl": "https://github.com/Tracer-Cloud.png",
-      "stars": 17531,
-      "forks": 2391,
+      "stars": 17962,
+      "forks": 2418,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -90,8 +103,8 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "avatarUrl": "https://github.com/zhouxiaoka.png",
-      "stars": 20862,
-      "forks": 2925,
+      "stars": 21512,
+      "forks": 2984,
       "todayStars": 0,
       "language": "Python",
       "topics": []

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T18:10:15.323Z",
+  "updated": "2026-12-03T19:28:31.731Z",
   "categories": {
     "trending": {
       "label": "热门趋势",
@@ -9,7 +9,7 @@
     "newest": {
       "label": "本周新星",
       "icon": "🆕",
-      "count": 15
+      "count": 16
     },
     "ai": {
       "label": "AI & LLM",
@@ -24,7 +24,7 @@
     "tools": {
       "label": "开发工具",
       "icon": "🛠",
-      "count": 7
+      "count": 8
     },
     "mobile": {
       "label": "移动开发",
