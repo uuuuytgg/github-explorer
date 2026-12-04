@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-03T19:28:31.731Z",
+  "updated": "2026-12-04T09:57:57.980Z",
   "count": 8,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "avatarUrl": "https://github.com/google-labs-code.png",
-      "stars": 16061,
-      "forks": 1841,
+      "stars": 16335,
+      "forks": 1887,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "avatarUrl": "https://github.com/GoogleChrome.png",
-      "stars": 12497,
-      "forks": 756,
+      "stars": 12576,
+      "forks": 760,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
       "url": "https://github.com/alibaba/open-code-review",
       "avatarUrl": "https://github.com/alibaba.png",
-      "stars": 58023,
-      "forks": 4615,
+      "stars": 58163,
+      "forks": 4626,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "avatarUrl": "https://github.com/tradermonty.png",
-      "stars": 9624,
-      "forks": 1514,
+      "stars": 9699,
+      "forks": 1520,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "avatarUrl": "https://github.com/ag-ui-protocol.png",
-      "stars": 22559,
-      "forks": 2052,
+      "stars": 22598,
+      "forks": 2054,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "url": "https://github.com/meta/astryx",
       "avatarUrl": "https://github.com/meta.png",
-      "stars": 34691,
-      "forks": 2699,
+      "stars": 34833,
+      "forks": 2713,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "avatarUrl": "https://github.com/obsidianmd.png",
-      "stars": 56055,
-      "forks": 3959,
+      "stars": 56191,
+      "forks": 3964,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "url": "https://github.com/dream-num/univer",
       "avatarUrl": "https://github.com/dream-num.png",
-      "stars": 32477,
-      "forks": 2850,
+      "stars": 32528,
+      "forks": 2852,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
