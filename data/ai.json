@@ -2,8 +2,8 @@
   "category": "ai",
   "label": "AI & LLM",
   "icon": "🤖",
-  "updated": "2026-12-04T18:38:18.622Z",
-  "count": 6,
+  "updated": "2026-12-05T01:20:21.526Z",
+  "count": 7,
   "repos": [
     {
       "fullName": "mattpocock/skills",
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 339332,
-      "forks": 28648,
+      "stars": 339553,
+      "forks": 28701,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "The Open Standard for Generative UI",
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://github.com/thesysdev.png",
-      "stars": 16998,
-      "forks": 1168,
+      "stars": 17207,
+      "forks": 1198,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,10 +38,23 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "url": "https://github.com/ravindu644/Droidspaces-OSS",
       "avatarUrl": "https://github.com/ravindu644.png",
-      "stars": 3003,
-      "forks": 324,
+      "stars": 3080,
+      "forks": 361,
       "todayStars": 0,
       "language": "Kotlin",
+      "topics": []
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "avatarUrl": "https://github.com/BitterSecurity.png",
+      "stars": 7195,
+      "forks": 1452,
+      "todayStars": 0,
+      "language": "Python",
       "topics": []
     },
     {
@@ -51,8 +64,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 31238,
-      "forks": 2537,
+      "stars": 31369,
+      "forks": 2567,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,8 +77,8 @@
       "description": "Chrome DevTools for coding agents",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "avatarUrl": "https://github.com/ChromeDevTools.png",
-      "stars": 60532,
-      "forks": 4872,
+      "stars": 60606,
+      "forks": 4904,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -77,8 +90,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "avatarUrl": "https://github.com/TauricResearch.png",
-      "stars": 124950,
-      "forks": 23881,
+      "stars": 125118,
+      "forks": 23924,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []

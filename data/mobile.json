@@ -2,7 +2,7 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-04T18:38:18.622Z",
+  "updated": "2026-12-05T01:20:21.526Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "url": "https://github.com/ravindu644/Droidspaces-OSS",
       "avatarUrl": "https://github.com/ravindu644.png",
-      "stars": 3003,
-      "forks": 324,
+      "stars": 3080,
+      "forks": 361,
       "todayStars": 0,
       "language": "Kotlin",
       "topics": []
