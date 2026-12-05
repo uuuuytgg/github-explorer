@@ -2,22 +2,9 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-05T09:18:31.572Z",
+  "updated": "2026-12-05T18:14:40.517Z",
   "count": 2,
   "repos": [
-    {
-      "fullName": "ravindu644/Droidspaces-OSS",
-      "owner": "ravindu644",
-      "name": "Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "avatarUrl": "https://github.com/ravindu644.png",
-      "stars": 3228,
-      "forks": 405,
-      "todayStars": 0,
-      "language": "Kotlin",
-      "topics": []
-    },
     {
       "fullName": "Infisical/infisical",
       "owner": "Infisical",
@@ -25,10 +12,23 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 31542,
-      "forks": 2620,
+      "stars": 31793,
+      "forks": 2671,
       "todayStars": 0,
       "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "avatarUrl": "https://github.com/Alishahryar1.png",
+      "stars": 77080,
+      "forks": 12014,
+      "todayStars": 0,
+      "language": "Python",
       "topics": []
     }
   ],
