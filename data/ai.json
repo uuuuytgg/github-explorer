@@ -2,7 +2,7 @@
   "category": "ai",
   "label": "AI & LLM",
   "icon": "🤖",
-  "updated": "2026-12-05T01:20:21.526Z",
+  "updated": "2026-12-05T09:18:31.572Z",
   "count": 7,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 339553,
-      "forks": 28701,
+      "stars": 339891,
+      "forks": 28776,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "The Open Standard for Generative UI",
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://github.com/thesysdev.png",
-      "stars": 17207,
-      "forks": 1198,
+      "stars": 17549,
+      "forks": 1242,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "url": "https://github.com/ravindu644/Droidspaces-OSS",
       "avatarUrl": "https://github.com/ravindu644.png",
-      "stars": 3080,
-      "forks": 361,
+      "stars": 3228,
+      "forks": 405,
       "todayStars": 0,
       "language": "Kotlin",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 7195,
-      "forks": 1452,
+      "stars": 7366,
+      "forks": 1487,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 31369,
-      "forks": 2567,
+      "stars": 31542,
+      "forks": 2620,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "Chrome DevTools for coding agents",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "avatarUrl": "https://github.com/ChromeDevTools.png",
-      "stars": 60606,
-      "forks": 4904,
+      "stars": 60739,
+      "forks": 4950,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "avatarUrl": "https://github.com/TauricResearch.png",
-      "stars": 125118,
-      "forks": 23924,
+      "stars": 125359,
+      "forks": 23974,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
