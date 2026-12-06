@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-06T07:21:54.569Z",
+  "updated": "2026-12-06T16:29:09.903Z",
   "count": 4,
   "repos": [
     {
@@ -12,10 +12,23 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "avatarUrl": "https://github.com/VoltAgent.png",
-      "stars": 135152,
-      "forks": 14847,
+      "stars": 135567,
+      "forks": 14880,
       "todayStars": 0,
       "language": "",
+      "topics": []
+    },
+    {
+      "fullName": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "description": "The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "avatarUrl": "https://github.com/thesysdev.png",
+      "stars": 18940,
+      "forks": 1373,
+      "todayStars": 0,
+      "language": "TypeScript",
       "topics": []
     },
     {
@@ -25,8 +38,8 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "avatarUrl": "https://github.com/cathrynlavery.png",
-      "stars": 79664,
-      "forks": 5591,
+      "stars": 79813,
+      "forks": 5608,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
@@ -38,21 +51,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "avatarUrl": "https://github.com/google-labs-code.png",
-      "stars": 16807,
-      "forks": 1931,
-      "todayStars": 0,
-      "language": "TypeScript",
-      "topics": []
-    },
-    {
-      "fullName": "thesysdev/openui",
-      "owner": "thesysdev",
-      "name": "openui",
-      "description": "The Open Standard for Generative UI",
-      "url": "https://github.com/thesysdev/openui",
-      "avatarUrl": "https://github.com/thesysdev.png",
-      "stars": 18499,
-      "forks": 1350,
+      "stars": 16915,
+      "forks": 1938,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
