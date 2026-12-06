@@ -2,8 +2,8 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-06T16:29:09.903Z",
-  "count": 4,
+  "updated": "2026-12-06T22:51:17.415Z",
+  "count": 5,
   "repos": [
     {
       "fullName": "Niko1221/Strata",
@@ -12,8 +12,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "url": "https://github.com/Niko1221/Strata",
       "avatarUrl": "https://github.com/Niko1221.png",
-      "stars": 53169,
-      "forks": 6114,
+      "stars": 53694,
+      "forks": 6196,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -25,10 +25,23 @@
       "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "url": "https://github.com/jundot/omlx",
       "avatarUrl": "https://github.com/jundot.png",
-      "stars": 24663,
-      "forks": 2375,
+      "stars": 24738,
+      "forks": 2422,
       "todayStars": 0,
       "language": "Python",
+      "topics": []
+    },
+    {
+      "fullName": "jesdga95/basalt",
+      "owner": "jesdga95",
+      "name": "basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "url": "https://github.com/jesdga95/basalt",
+      "avatarUrl": "https://github.com/jesdga95.png",
+      "stars": 3377,
+      "forks": 607,
+      "todayStars": 0,
+      "language": "C++",
       "topics": []
     },
     {
@@ -38,8 +51,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 32393,
-      "forks": 2750,
+      "stars": 32549,
+      "forks": 2792,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -51,8 +64,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "url": "https://github.com/ArnasDon/wacrm",
       "avatarUrl": "https://github.com/ArnasDon.png",
-      "stars": 3474,
-      "forks": 7403,
+      "stars": 3560,
+      "forks": 7458,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
