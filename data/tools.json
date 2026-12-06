@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-05T18:14:40.517Z",
+  "updated": "2026-12-06T00:03:32.251Z",
   "count": 7,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 31793,
-      "forks": 2671,
+      "stars": 31958,
+      "forks": 2723,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "url": "https://github.com/jundot/omlx",
       "avatarUrl": "https://github.com/jundot.png",
-      "stars": 24395,
-      "forks": 2311,
+      "stars": 24473,
+      "forks": 2356,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 340274,
-      "forks": 28833,
+      "stars": 340461,
+      "forks": 28890,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "url": "https://github.com/Niko1221/Strata",
       "avatarUrl": "https://github.com/Niko1221.png",
-      "stars": 51781,
-      "forks": 5959,
+      "stars": 51974,
+      "forks": 6021,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "avatarUrl": "https://github.com/Alishahryar1.png",
-      "stars": 77080,
-      "forks": 12014,
+      "stars": 77251,
+      "forks": 12085,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "A guide on how to use the Figma MCP server",
       "url": "https://github.com/figma/mcp-server-guide",
       "avatarUrl": "https://github.com/figma.png",
-      "stars": 2342,
-      "forks": 257,
+      "stars": 2390,
+      "forks": 303,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "url": "https://github.com/ArnasDon/wacrm",
       "avatarUrl": "https://github.com/ArnasDon.png",
-      "stars": 3183,
-      "forks": 7301,
+      "stars": 3262,
+      "forks": 7355,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
