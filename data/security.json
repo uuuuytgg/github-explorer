@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-07T03:51:35.483Z",
+  "updated": "2026-12-07T14:21:40.318Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 32664,
-      "forks": 2811,
+      "stars": 32891,
+      "forks": 2866,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
