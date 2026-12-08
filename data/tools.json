@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-07T14:21:40.318Z",
+  "updated": "2026-12-08T03:40:06.220Z",
   "count": 8,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "url": "https://github.com/Niko1221/Strata",
       "avatarUrl": "https://github.com/Niko1221.png",
-      "stars": 55609,
-      "forks": 6422,
+      "stars": 56487,
+      "forks": 6544,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "avatarUrl": "https://github.com/Infisical.png",
-      "stars": 32891,
-      "forks": 2866,
+      "stars": 33133,
+      "forks": 2925,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "url": "https://github.com/jesdga95/basalt",
       "avatarUrl": "https://github.com/jesdga95.png",
-      "stars": 3823,
-      "forks": 723,
+      "stars": 4113,
+      "forks": 793,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "url": "https://github.com/magnitudedev/magnitude",
       "avatarUrl": "https://github.com/magnitudedev.png",
-      "stars": 11195,
-      "forks": 857,
+      "stars": 11972,
+      "forks": 965,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "url": "https://github.com/jundot/omlx",
       "avatarUrl": "https://github.com/jundot.png",
-      "stars": 24930,
-      "forks": 2487,
+      "stars": 25043,
+      "forks": 2559,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
       "url": "https://github.com/lukasz-madon/awesome-remote-job",
       "avatarUrl": "https://github.com/lukasz-madon.png",
-      "stars": 53666,
-      "forks": 5183,
+      "stars": 54465,
+      "forks": 5278,
       "todayStars": 0,
       "language": "",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Make Any Website into CLI &amp; Use your logged-in browser by AI agent.",
       "url": "https://github.com/jackwener/OpenCLI",
       "avatarUrl": "https://github.com/jackwener.png",
-      "stars": 31994,
-      "forks": 3154,
+      "stars": 32303,
+      "forks": 3211,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "url": "https://github.com/avelino/awesome-go",
       "avatarUrl": "https://github.com/avelino.png",
-      "stars": 198037,
-      "forks": 13838,
+      "stars": 198258,
+      "forks": 13888,
       "todayStars": 0,
       "language": "Go",
       "topics": []

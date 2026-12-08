@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-07T14:21:40.318Z",
+  "updated": "2026-12-08T03:40:06.220Z",
   "count": 4,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "avatarUrl": "https://github.com/VoltAgent.png",
-      "stars": 136490,
-      "forks": 14957,
+      "stars": 136935,
+      "forks": 14987,
       "todayStars": 0,
       "language": "",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "The Open Standard for Generative UI",
       "url": "https://github.com/thesysdev/openui",
       "avatarUrl": "https://github.com/thesysdev.png",
-      "stars": 20144,
-      "forks": 1539,
+      "stars": 20773,
+      "forks": 1614,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "avatarUrl": "https://github.com/cathrynlavery.png",
-      "stars": 80200,
-      "forks": 5574,
+      "stars": 80443,
+      "forks": 5572,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "avatarUrl": "https://github.com/google-labs-code.png",
-      "stars": 17122,
-      "forks": 1899,
+      "stars": 17219,
+      "forks": 1862,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
