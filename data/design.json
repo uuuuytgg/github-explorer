@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-08T14:52:55.756Z",
+  "updated": "2026-12-09T01:01:41.702Z",
   "count": 4,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "avatarUrl": "https://github.com/VoltAgent.png",
-      "stars": 137285,
-      "forks": 15009,
+      "stars": 137540,
+      "forks": 15024,
       "todayStars": 0,
       "language": "",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "url": "https://github.com/magnitudedev/magnitude",
       "avatarUrl": "https://github.com/magnitudedev.png",
-      "stars": 12617,
-      "forks": 1070,
+      "stars": 13092,
+      "forks": 1099,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "url": "https://github.com/jundot/omlx",
       "avatarUrl": "https://github.com/jundot.png",
-      "stars": 25121,
-      "forks": 2597,
+      "stars": 25168,
+      "forks": 2596,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "avatarUrl": "https://github.com/cathrynlavery.png",
-      "stars": 80695,
-      "forks": 5562,
+      "stars": 80804,
+      "forks": 5553,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
