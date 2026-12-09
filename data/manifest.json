@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09T01:01:41.702Z",
+  "updated": "2026-12-09T12:41:03.067Z",
   "categories": {
     "trending": {
       "label": "热门趋势",
       "icon": "🔥",
-      "count": 21
+      "count": 13
     },
     "newest": {
       "label": "本周新星",
       "icon": "🆕",
-      "count": 15
+      "count": 18
     },
     "ai": {
       "label": "AI & LLM",
@@ -19,12 +19,12 @@
     "design": {
       "label": "设计系统",
       "icon": "🎨",
-      "count": 4
+      "count": 7
     },
     "tools": {
       "label": "开发工具",
       "icon": "🛠",
-      "count": 12
+      "count": 8
     },
     "mobile": {
       "label": "移动开发",
