@@ -2,8 +2,8 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-10T03:37:53.918Z",
-  "count": 1,
+  "updated": "2026-12-10T18:54:02.967Z",
+  "count": 2,
   "repos": [
     {
       "fullName": "mksglu/context-mode",
@@ -12,10 +12,23 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode",
       "avatarUrl": "https://github.com/mksglu.png",
-      "stars": 35460,
-      "forks": 2445,
+      "stars": 35781,
+      "forks": 2448,
       "todayStars": 0,
       "language": "JavaScript",
+      "topics": []
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "avatarUrl": "https://github.com/koala73.png",
+      "stars": 92160,
+      "forks": 14428,
+      "todayStars": 0,
+      "language": "TypeScript",
       "topics": []
     }
   ],
