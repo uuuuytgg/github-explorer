@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-09T12:41:03.067Z",
+  "updated": "2026-12-10T03:37:53.918Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode",
       "avatarUrl": "https://github.com/mksglu.png",
-      "stars": 35224,
-      "forks": 2429,
+      "stars": 35460,
+      "forks": 2445,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
