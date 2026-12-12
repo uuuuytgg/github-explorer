@@ -2,8 +2,8 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-11T09:28:52.724Z",
-  "count": 2,
+  "updated": "2026-12-12T02:41:49.418Z",
+  "count": 3,
   "repos": [
     {
       "fullName": "mksglu/context-mode",
@@ -12,8 +12,21 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode",
       "avatarUrl": "https://github.com/mksglu.png",
-      "stars": 36055,
-      "forks": 2457,
+      "stars": 36909,
+      "forks": 2498,
+      "todayStars": 0,
+      "language": "JavaScript",
+      "topics": []
+    },
+    {
+      "fullName": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "name": "security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "avatarUrl": "https://github.com/cloudflare.png",
+      "stars": 85321,
+      "forks": 5881,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -25,8 +38,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
       "avatarUrl": "https://github.com/koala73.png",
-      "stars": 92567,
-      "forks": 14514,
+      "stars": 92989,
+      "forks": 14597,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
