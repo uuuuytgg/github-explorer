@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:56:42.245Z",
+  "updated": "2026-12-13T22:26:59.492Z",
   "categories": {
     "trending": {
       "label": "热门趋势",
@@ -9,17 +9,17 @@
     "newest": {
       "label": "本周新星",
       "icon": "🆕",
-      "count": 17
+      "count": 19
     },
     "ai": {
       "label": "AI & LLM",
       "icon": "🤖",
-      "count": 10
+      "count": 9
     },
     "design": {
       "label": "设计系统",
       "icon": "🎨",
-      "count": 11
+      "count": 12
     },
     "tools": {
       "label": "开发工具",
@@ -34,7 +34,7 @@
     "security": {
       "label": "安全研究",
       "icon": "🔐",
-      "count": 4
+      "count": 5
     }
   }
 }

@@ -2,7 +2,7 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-13T06:56:42.245Z",
+  "updated": "2026-12-13T22:26:59.492Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "avatarUrl": "https://github.com/twobirdsfly.png",
-      "stars": 10208,
-      "forks": 1267,
+      "stars": 11527,
+      "forks": 1472,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
