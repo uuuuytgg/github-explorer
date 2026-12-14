@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-13T22:26:59.492Z",
+  "updated": "2026-12-14T10:03:57.003Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "url": "https://github.com/mksglu/context-mode",
       "avatarUrl": "https://github.com/mksglu.png",
-      "stars": 38956,
-      "forks": 2775,
+      "stars": 39768,
+      "forks": 2818,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "avatarUrl": "https://github.com/twobirdsfly.png",
-      "stars": 11527,
-      "forks": 1472,
+      "stars": 13671,
+      "forks": 1756,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
       "avatarUrl": "https://github.com/koala73.png",
-      "stars": 94104,
-      "forks": 14919,
+      "stars": 94582,
+      "forks": 15006,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
       "avatarUrl": "https://github.com/KeygraphHQ.png",
-      "stars": 53351,
-      "forks": 6404,
+      "stars": 53728,
+      "forks": 6506,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "url": "https://github.com/MervinPraison/PraisonAI",
       "avatarUrl": "https://github.com/MervinPraison.png",
-      "stars": 10266,
-      "forks": 1869,
+      "stars": 10453,
+      "forks": 1951,
       "todayStars": 0,
       "language": "Python",
       "topics": []
