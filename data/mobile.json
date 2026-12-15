@@ -2,8 +2,8 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-14T10:03:57.003Z",
-  "count": 1,
+  "updated": "2026-12-15T07:35:29.221Z",
+  "count": 2,
   "repos": [
     {
       "fullName": "twobirdsfly/Hentai-Park",
@@ -12,10 +12,23 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "avatarUrl": "https://github.com/twobirdsfly.png",
-      "stars": 13671,
-      "forks": 1756,
+      "stars": 15948,
+      "forks": 1855,
       "todayStars": 0,
       "language": "TypeScript",
+      "topics": []
+    },
+    {
+      "fullName": "Genymobile/scrcpy",
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "description": "Display and control your Android device",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "avatarUrl": "https://github.com/Genymobile.png",
+      "stars": 158020,
+      "forks": 14522,
+      "todayStars": 0,
+      "language": "C",
       "topics": []
     }
   ],
