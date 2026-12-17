@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-16T22:11:30.829Z",
+  "updated": "2026-12-17T02:19:32.373Z",
   "count": 8,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 17790,
-      "forks": 3124,
+      "stars": 18040,
+      "forks": 3100,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "url": "https://github.com/langbot-app/LangBot",
       "avatarUrl": "https://github.com/langbot-app.png",
-      "stars": 25285,
-      "forks": 2376,
+      "stars": 25326,
+      "forks": 2345,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "url": "https://github.com/magnitudedev/magnitude",
       "avatarUrl": "https://github.com/magnitudedev.png",
-      "stars": 21139,
-      "forks": 1754,
+      "stars": 21265,
+      "forks": 1738,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
       "avatarUrl": "https://github.com/koala73.png",
-      "stars": 95205,
-      "forks": 14791,
+      "stars": 95233,
+      "forks": 14599,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "avatarUrl": "https://github.com/PurpleDoubleD.png",
-      "stars": 9609,
-      "forks": 1229,
+      "stars": 9639,
+      "forks": 1235,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "url": "https://github.com/forcedotcom/sf-skills",
       "avatarUrl": "https://github.com/forcedotcom.png",
-      "stars": 1717,
-      "forks": 477,
+      "stars": 1723,
+      "forks": 471,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "url": "https://github.com/RinDig/icm-architect",
       "avatarUrl": "https://github.com/RinDig.png",
-      "stars": 13000,
-      "forks": 1096,
+      "stars": 13039,
+      "forks": 1056,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "url": "https://github.com/ArnasDon/wacrm",
       "avatarUrl": "https://github.com/ArnasDon.png",
-      "stars": 4916,
-      "forks": 8071,
+      "stars": 4922,
+      "forks": 8059,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []

@@ -2,7 +2,7 @@
   "category": "ai",
   "label": "AI & LLM",
   "icon": "🤖",
-  "updated": "2026-12-16T22:11:30.829Z",
+  "updated": "2026-12-17T02:19:32.373Z",
   "count": 9,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "url": "https://github.com/openai/plugins",
       "avatarUrl": "https://github.com/openai.png",
-      "stars": 10010,
-      "forks": 1257,
+      "stars": 10183,
+      "forks": 1258,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "url": "https://github.com/heygen-com/hyperframes",
       "avatarUrl": "https://github.com/heygen-com.png",
-      "stars": 108451,
-      "forks": 10212,
+      "stars": 108685,
+      "forks": 10139,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "avatarUrl": "https://github.com/shanraisshan.png",
-      "stars": 71196,
-      "forks": 7016,
+      "stars": 71397,
+      "forks": 7029,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 349507,
-      "forks": 29681,
+      "stars": 349697,
+      "forks": 29655,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 17790,
-      "forks": 3124,
+      "stars": 18040,
+      "forks": 3100,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "url": "https://github.com/Zaneris/passenger",
       "avatarUrl": "https://github.com/Zaneris.png",
-      "stars": 1857,
-      "forks": 134,
+      "stars": 1915,
+      "forks": 140,
       "todayStars": 0,
       "language": "C#",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "avatarUrl": "https://github.com/jamwithai.png",
-      "stars": 10863,
-      "forks": 2350,
+      "stars": 10935,
+      "forks": 2357,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "url": "https://github.com/vllm-project/vllm-ascend",
       "avatarUrl": "https://github.com/vllm-project.png",
-      "stars": 3345,
-      "forks": 3054,
+      "stars": 3377,
+      "forks": 3052,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -116,8 +116,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "url": "https://github.com/aquasecurity/trivy",
       "avatarUrl": "https://github.com/aquasecurity.png",
-      "stars": 40453,
-      "forks": 1061,
+      "stars": 40516,
+      "forks": 1067,
       "todayStars": 0,
       "language": "Go",
       "topics": []
