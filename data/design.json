@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-17T15:21:40.109Z",
+  "updated": "2026-12-17T19:49:53.528Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 18754,
-      "forks": 3202,
+      "stars": 18983,
+      "forks": 3230,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "url": "https://github.com/langbot-app/LangBot",
       "avatarUrl": "https://github.com/langbot-app.png",
-      "stars": 25518,
-      "forks": 2364,
+      "stars": 25560,
+      "forks": 2366,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "url": "https://github.com/magnitudedev/magnitude",
       "avatarUrl": "https://github.com/magnitudedev.png",
-      "stars": 21572,
-      "forks": 1764,
+      "stars": 21679,
+      "forks": 1781,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -51,7 +51,7 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
       "avatarUrl": "https://github.com/koala73.png",
-      "stars": 95358,
+      "stars": 95383,
       "forks": 14613,
       "todayStars": 0,
       "language": "TypeScript",
@@ -64,8 +64,8 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "url": "https://github.com/forcedotcom/sf-skills",
       "avatarUrl": "https://github.com/forcedotcom.png",
-      "stars": 1744,
-      "forks": 473,
+      "stars": 1750,
+      "forks": 474,
       "todayStars": 0,
       "language": "Python",
       "topics": []
