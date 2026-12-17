@@ -2,7 +2,7 @@
   "category": "ai",
   "label": "AI & LLM",
   "icon": "🤖",
-  "updated": "2026-12-17T19:49:53.528Z",
+  "updated": "2026-12-17T23:12:59.205Z",
   "count": 8,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "OpenAI Plugins",
       "url": "https://github.com/openai/plugins",
       "avatarUrl": "https://github.com/openai.png",
-      "stars": 11082,
-      "forks": 1327,
+      "stars": 11193,
+      "forks": 1336,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 350684,
-      "forks": 29730,
+      "stars": 350798,
+      "forks": 29738,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "avatarUrl": "https://github.com/shanraisshan.png",
-      "stars": 72323,
-      "forks": 7094,
+      "stars": 72450,
+      "forks": 7098,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "url": "https://github.com/google-gemini/gemini-skills",
       "avatarUrl": "https://github.com/google-gemini.png",
-      "stars": 5866,
-      "forks": 637,
+      "stars": 5920,
+      "forks": 641,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "url": "https://github.com/aquasecurity/trivy",
       "avatarUrl": "https://github.com/aquasecurity.png",
-      "stars": 40760,
-      "forks": 1078,
+      "stars": 40795,
+      "forks": 1080,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "url": "https://github.com/Zaneris/passenger",
       "avatarUrl": "https://github.com/Zaneris.png",
-      "stars": 2125,
-      "forks": 150,
+      "stars": 2148,
+      "forks": 151,
       "todayStars": 0,
       "language": "C#",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 18983,
-      "forks": 3230,
+      "stars": 19116,
+      "forks": 3240,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "An agentic skills framework &amp; software development methodology that works.",
       "url": "https://github.com/obra/superpowers",
       "avatarUrl": "https://github.com/obra.png",
-      "stars": 339689,
-      "forks": 30252,
+      "stars": 339762,
+      "forks": 30255,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
