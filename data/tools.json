@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-17T02:19:32.373Z",
+  "updated": "2026-12-17T08:39:11.644Z",
   "count": 6,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "avatarUrl": "https://github.com/danieldaeschle.png",
-      "stars": 2644,
-      "forks": 286,
+      "stars": 2792,
+      "forks": 300,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "avatarUrl": "https://github.com/shanraisshan.png",
-      "stars": 71397,
-      "forks": 7029,
+      "stars": 71743,
+      "forks": 7055,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 349697,
-      "forks": 29655,
+      "stars": 350080,
+      "forks": 29690,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "url": "https://github.com/Zaneris/passenger",
       "avatarUrl": "https://github.com/Zaneris.png",
-      "stars": 1915,
-      "forks": 140,
+      "stars": 2001,
+      "forks": 144,
       "todayStars": 0,
       "language": "C#",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "url": "https://github.com/aquasecurity/trivy",
       "avatarUrl": "https://github.com/aquasecurity.png",
-      "stars": 40516,
-      "forks": 1067,
+      "stars": 40621,
+      "forks": 1075,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "url": "https://github.com/gofiber/fiber",
       "avatarUrl": "https://github.com/gofiber.png",
-      "stars": 40714,
-      "forks": 2236,
+      "stars": 40801,
+      "forks": 2241,
       "todayStars": 0,
       "language": "Go",
       "topics": []
