@@ -2,7 +2,7 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-19T20:39:03.103Z",
+  "updated": "2026-12-19T23:29:23.086Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "url": "https://github.com/seemoo-lab/openhaystack",
       "avatarUrl": "https://github.com/seemoo-lab.png",
-      "stars": 14895,
-      "forks": 749,
+      "stars": 14935,
+      "forks": 751,
       "todayStars": 0,
       "language": "Swift",
       "topics": []
