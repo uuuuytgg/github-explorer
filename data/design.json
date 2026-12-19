@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-19T13:40:13.319Z",
+  "updated": "2026-12-19T17:53:32.548Z",
   "count": 6,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 20313,
-      "forks": 3409,
+      "stars": 20432,
+      "forks": 3428,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "url": "https://github.com/Ray-lea/Argus",
       "avatarUrl": "https://github.com/Ray-lea.png",
-      "stars": 27015,
-      "forks": 911,
+      "stars": 27375,
+      "forks": 921,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -35,11 +35,11 @@
       "fullName": "langbot-app/LangBot",
       "owner": "langbot-app",
       "name": "LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / ��书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "url": "https://github.com/langbot-app/LangBot",
       "avatarUrl": "https://github.com/langbot-app.png",
-      "stars": 25989,
-      "forks": 2426,
+      "stars": 26039,
+      "forks": 2430,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "url": "https://github.com/magnitudedev/magnitude",
       "avatarUrl": "https://github.com/magnitudedev.png",
-      "stars": 22666,
-      "forks": 1878,
+      "stars": 22802,
+      "forks": 1890,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "url": "https://github.com/zed-industries/gpui",
       "avatarUrl": "https://github.com/zed-industries.png",
-      "stars": 7908,
-      "forks": 372,
+      "stars": 7947,
+      "forks": 378,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "url": "https://github.com/koala73/worldmonitor",
       "avatarUrl": "https://github.com/koala73.png",
-      "stars": 95670,
-      "forks": 14643,
+      "stars": 95705,
+      "forks": 14646,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []

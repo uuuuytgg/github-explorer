@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-19T13:40:13.319Z",
+  "updated": "2026-12-19T17:53:32.548Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "avatarUrl": "https://github.com/0x4m4.png",
-      "stars": 15460,
-      "forks": 3246,
+      "stars": 15575,
+      "forks": 3253,
       "todayStars": 0,
       "language": "Python",
       "topics": []

@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-19T13:40:13.319Z",
+  "updated": "2026-12-19T17:53:32.548Z",
   "count": 8,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "avatarUrl": "https://github.com/sickn33.png",
-      "stars": 51863,
-      "forks": 7580,
+      "stars": 51996,
+      "forks": 7586,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "avatarUrl": "https://github.com/HiveForensics-AI.png",
-      "stars": 311,
-      "forks": 247,
+      "stars": 370,
+      "forks": 264,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 352649,
-      "forks": 29908,
+      "stars": 352845,
+      "forks": 29922,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "url": "https://github.com/NVIDIA/physicsnemo",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 3976,
-      "forks": 903,
+      "stars": 4046,
+      "forks": 906,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "url": "https://github.com/antirez/ds4",
       "avatarUrl": "https://github.com/antirez.png",
-      "stars": 24771,
-      "forks": 2445,
+      "stars": 24805,
+      "forks": 2447,
       "todayStars": 0,
       "language": "C",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "avatarUrl": "https://github.com/0x4m4.png",
-      "stars": 15460,
-      "forks": 3246,
+      "stars": 15575,
+      "forks": 3253,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
       "url": "https://github.com/seemoo-lab/openhaystack",
       "avatarUrl": "https://github.com/seemoo-lab.png",
-      "stars": 14761,
-      "forks": 744,
+      "stars": 14846,
+      "forks": 748,
       "todayStars": 0,
       "language": "Swift",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "url": "https://github.com/google-gemini/gemini-skills",
       "avatarUrl": "https://github.com/google-gemini.png",
-      "stars": 6850,
-      "forks": 697,
+      "stars": 6961,
+      "forks": 711,
       "todayStars": 0,
       "language": "Python",
       "topics": []
