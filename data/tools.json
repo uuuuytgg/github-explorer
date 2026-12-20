@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-20T18:18:11.920Z",
+  "updated": "2026-12-20T21:48:30.648Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "avatarUrl": "https://github.com/HiveForensics-AI.png",
-      "stars": 698,
-      "forks": 304,
+      "stars": 751,
+      "forks": 311,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "url": "https://github.com/1jehuang/jcode",
       "avatarUrl": "https://github.com/1jehuang.png",
-      "stars": 22959,
-      "forks": 2721,
+      "stars": 23013,
+      "forks": 2725,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -38,7 +38,7 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "url": "https://github.com/antirez/ds4",
       "avatarUrl": "https://github.com/antirez.png",
-      "stars": 24995,
+      "stars": 25027,
       "forks": 2458,
       "todayStars": 0,
       "language": "C",
@@ -51,8 +51,8 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "avatarUrl": "https://github.com/sickn33.png",
-      "stars": 52611,
-      "forks": 7636,
+      "stars": 52706,
+      "forks": 7644,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "url": "https://github.com/SnailSploit/Claude-Red",
       "avatarUrl": "https://github.com/SnailSploit.png",
-      "stars": 12832,
-      "forks": 1837,
+      "stars": 12903,
+      "forks": 1838,
       "todayStars": 0,
       "language": "Python",
       "topics": []
