@@ -2,8 +2,22 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-21T06:33:57.051Z",
-  "count": 0,
-  "repos": [],
+  "updated": "2026-12-21T16:10:40.305Z",
+  "count": 1,
+  "repos": [
+    {
+      "fullName": "HuskerMinion/techo5",
+      "owner": "HuskerMinion",
+      "name": "techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "avatarUrl": "https://github.com/HuskerMinion.png",
+      "stars": 1602,
+      "forks": 220,
+      "todayStars": 0,
+      "language": "Go",
+      "topics": []
+    }
+  ],
   "error": null
 }
