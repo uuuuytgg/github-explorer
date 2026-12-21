@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-21T16:10:40.305Z",
+  "updated": "2026-12-21T22:58:58.839Z",
   "count": 6,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 21584,
-      "forks": 3625,
+      "stars": 21827,
+      "forks": 3663,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "url": "https://github.com/Leonxlnx/cinetic",
       "avatarUrl": "https://github.com/Leonxlnx.png",
-      "stars": 8295,
-      "forks": 532,
+      "stars": 8734,
+      "forks": 565,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "url": "https://github.com/Ray-lea/Argus",
       "avatarUrl": "https://github.com/Ray-lea.png",
-      "stars": 30622,
-      "forks": 1020,
+      "stars": 30918,
+      "forks": 1026,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "url": "https://github.com/deepseek-ai/3FS",
       "avatarUrl": "https://github.com/deepseek-ai.png",
-      "stars": 11443,
-      "forks": 1258,
+      "stars": 11566,
+      "forks": 1265,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "url": "https://github.com/magnitudedev/magnitude",
       "avatarUrl": "https://github.com/magnitudedev.png",
-      "stars": 23699,
-      "forks": 1995,
+      "stars": 23854,
+      "forks": 2002,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
       "avatarUrl": "https://github.com/fastrepl.png",
-      "stars": 12299,
-      "forks": 957,
+      "stars": 12493,
+      "forks": 968,
       "todayStars": 0,
       "language": "Rust",
       "topics": []

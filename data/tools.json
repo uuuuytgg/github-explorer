@@ -2,22 +2,9 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-21T16:10:40.305Z",
-  "count": 3,
+  "updated": "2026-12-21T22:58:58.839Z",
+  "count": 2,
   "repos": [
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "name": "agentic-awesome-skills",
-      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "avatarUrl": "https://github.com/sickn33.png",
-      "stars": 53359,
-      "forks": 7688,
-      "todayStars": 0,
-      "language": "Python",
-      "topics": []
-    },
     {
       "fullName": "1jehuang/jcode",
       "owner": "1jehuang",
@@ -25,8 +12,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "url": "https://github.com/1jehuang/jcode",
       "avatarUrl": "https://github.com/1jehuang.png",
-      "stars": 23344,
-      "forks": 2750,
+      "stars": 23408,
+      "forks": 2757,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -38,8 +25,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "avatarUrl": "https://github.com/HiveForensics-AI.png",
-      "stars": 1102,
-      "forks": 355,
+      "stars": 1171,
+      "forks": 364,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
