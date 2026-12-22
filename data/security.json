@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-21T22:58:58.839Z",
+  "updated": "2026-12-22T03:40:34.626Z",
   "count": 3,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "url": "https://github.com/openhackai/OpenHack",
       "avatarUrl": "https://github.com/openhackai.png",
-      "stars": 4017,
-      "forks": 658,
+      "stars": 4221,
+      "forks": 679,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "the LLM vulnerability scanner",
       "url": "https://github.com/NVIDIA/garak",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 11837,
-      "forks": 1817,
+      "stars": 12003,
+      "forks": 1837,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC",
       "avatarUrl": "https://github.com/affaan-m.png",
-      "stars": 326276,
-      "forks": 47649,
+      "stars": 326386,
+      "forks": 47663,
       "todayStars": 0,
       "language": "JavaScript",
       "topics": []
