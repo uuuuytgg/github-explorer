@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-23T09:05:29.058Z",
+  "updated": "2026-12-23T16:31:11.036Z",
   "count": 3,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "url": "https://github.com/NVIDIA/NOCA",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 9784,
-      "forks": 829,
+      "stars": 10594,
+      "forks": 884,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "the LLM vulnerability scanner",
       "url": "https://github.com/NVIDIA/garak",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 12689,
-      "forks": 1887,
+      "stars": 12827,
+      "forks": 1896,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "The #1 Open Source Pentest Harness",
       "url": "https://github.com/openhackai/OpenHack",
       "avatarUrl": "https://github.com/openhackai.png",
-      "stars": 5302,
-      "forks": 810,
+      "stars": 5559,
+      "forks": 837,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
