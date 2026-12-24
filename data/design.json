@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-24T07:58:19.628Z",
+  "updated": "2026-12-24T15:22:00.916Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "url": "https://github.com/Leonxlnx/cinetic",
       "avatarUrl": "https://github.com/Leonxlnx.png",
-      "stars": 11900,
-      "forks": 737,
+      "stars": 12148,
+      "forks": 759,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "url": "https://github.com/deepseek-ai/3FS",
       "avatarUrl": "https://github.com/deepseek-ai.png",
-      "stars": 12615,
-      "forks": 1324,
+      "stars": 12655,
+      "forks": 1328,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -38,23 +38,10 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
       "avatarUrl": "https://github.com/fastrepl.png",
-      "stars": 13871,
-      "forks": 1037,
+      "stars": 13983,
+      "forks": 1044,
       "todayStars": 0,
       "language": "Rust",
-      "topics": []
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "name": "Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 23306,
-      "forks": 3957,
-      "todayStars": 0,
-      "language": "Python",
       "topics": []
     },
     {
@@ -64,8 +51,21 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "url": "https://github.com/Ray-lea/Argus",
       "avatarUrl": "https://github.com/Ray-lea.png",
-      "stars": 35219,
-      "forks": 1152,
+      "stars": 35796,
+      "forks": 1167,
+      "todayStars": 0,
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "owner": "anomalyco",
+      "name": "rune",
+      "description": "Rune: Native UI framework",
+      "url": "https://github.com/anomalyco/rune",
+      "avatarUrl": "https://github.com/anomalyco.png",
+      "stars": 14382,
+      "forks": 652,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
