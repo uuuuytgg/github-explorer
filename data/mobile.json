@@ -2,7 +2,7 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-24T01:52:45.256Z",
+  "updated": "2026-12-24T07:58:19.628Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "url": "https://github.com/electron/electron",
       "avatarUrl": "https://github.com/electron.png",
-      "stars": 124525,
-      "forks": 18021,
+      "stars": 124587,
+      "forks": 18010,
       "todayStars": 0,
       "language": "C++",
       "topics": []

@@ -2,7 +2,7 @@
   "category": "ai",
   "label": "AI & LLM",
   "icon": "🤖",
-  "updated": "2026-12-24T01:52:45.256Z",
+  "updated": "2026-12-24T07:58:19.628Z",
   "count": 9,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "url": "https://github.com/mlflow/mlflow",
       "avatarUrl": "https://github.com/mlflow.png",
-      "stars": 29519,
-      "forks": 6799,
+      "stars": 29851,
+      "forks": 6815,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "url": "https://github.com/vllm-project/vllm",
       "avatarUrl": "https://github.com/vllm-project.png",
-      "stars": 99430,
-      "forks": 26716,
+      "stars": 99480,
+      "forks": 26735,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "url": "https://github.com/n8n-io/n8n",
       "avatarUrl": "https://github.com/n8n-io.png",
-      "stars": 215159,
-      "forks": 61967,
+      "stars": 215272,
+      "forks": 61975,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "avatarUrl": "https://github.com/nextlevelbuilder.png",
-      "stars": 168590,
-      "forks": 17606,
+      "stars": 168937,
+      "forks": 17631,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "avatarUrl": "https://github.com/kalil0321.png",
-      "stars": 8668,
-      "forks": 860,
+      "stars": 9035,
+      "forks": 879,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "url": "https://github.com/NVIDIA/NOCA",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 11220,
-      "forks": 928,
+      "stars": 11502,
+      "forks": 953,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "url": "https://github.com/earendil-works/pi",
       "avatarUrl": "https://github.com/earendil-works.png",
-      "stars": 128994,
-      "forks": 16766,
+      "stars": 129103,
+      "forks": 16778,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "url": "https://github.com/appwrite/appwrite",
       "avatarUrl": "https://github.com/appwrite.png",
-      "stars": 59231,
-      "forks": 5941,
+      "stars": 59304,
+      "forks": 5943,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -116,8 +116,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
       "url": "https://github.com/alibaba/open-code-review",
       "avatarUrl": "https://github.com/alibaba.png",
-      "stars": 60399,
-      "forks": 4681,
+      "stars": 60558,
+      "forks": 4683,
       "todayStars": 0,
       "language": "Go",
       "topics": []

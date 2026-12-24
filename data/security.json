@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-24T01:52:45.256Z",
+  "updated": "2026-12-24T07:58:19.628Z",
   "count": 3,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "url": "https://github.com/ruvnet/RuView",
       "avatarUrl": "https://github.com/ruvnet.png",
-      "stars": 110079,
-      "forks": 14182,
+      "stars": 110242,
+      "forks": 14189,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "url": "https://github.com/NVIDIA/NOCA",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 11220,
-      "forks": 928,
+      "stars": 11502,
+      "forks": 953,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "url": "https://github.com/appwrite/appwrite",
       "avatarUrl": "https://github.com/appwrite.png",
-      "stars": 59231,
-      "forks": 5941,
+      "stars": 59304,
+      "forks": 5943,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
