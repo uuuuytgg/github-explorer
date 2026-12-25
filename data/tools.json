@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-24T20:44:46.243Z",
+  "updated": "2026-12-25T00:47:22.797Z",
   "count": 9,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "avatarUrl": "https://github.com/nextlevelbuilder.png",
-      "stars": 169812,
-      "forks": 17699,
+      "stars": 170023,
+      "forks": 17717,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "url": "https://github.com/NVIDIA/NOCA",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 12154,
-      "forks": 1021,
+      "stars": 12303,
+      "forks": 1038,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "url": "https://github.com/earendil-works/pi",
       "avatarUrl": "https://github.com/earendil-works.png",
-      "stars": 129358,
-      "forks": 16804,
+      "stars": 129395,
+      "forks": 16812,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "url": "https://github.com/stablyai/orca",
       "avatarUrl": "https://github.com/stablyai.png",
-      "stars": 210549,
-      "forks": 13664,
+      "stars": 210775,
+      "forks": 13677,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "avatarUrl": "https://github.com/kalil0321.png",
-      "stars": 9803,
-      "forks": 929,
+      "stars": 9995,
+      "forks": 940,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "avatarUrl": "https://github.com/hacksider.png",
-      "stars": 101828,
-      "forks": 14835,
+      "stars": 101897,
+      "forks": 14837,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
       "url": "https://github.com/alibaba/open-code-review",
       "avatarUrl": "https://github.com/alibaba.png",
-      "stars": 60797,
-      "forks": 4702,
+      "stars": 60846,
+      "forks": 4706,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -103,8 +103,8 @@
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "url": "https://github.com/BerriAI/litellm",
       "avatarUrl": "https://github.com/BerriAI.png",
-      "stars": 65759,
-      "forks": 14377,
+      "stars": 65773,
+      "forks": 14381,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -116,8 +116,8 @@
       "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "url": "https://github.com/anthropics/sandbox-runtime",
       "avatarUrl": "https://github.com/anthropics.png",
-      "stars": 8312,
-      "forks": 750,
+      "stars": 8361,
+      "forks": 754,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []

@@ -2,7 +2,7 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-24T20:44:46.243Z",
+  "updated": "2026-12-25T00:47:22.797Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "url": "https://github.com/stablyai/orca",
       "avatarUrl": "https://github.com/stablyai.png",
-      "stars": 210549,
-      "forks": 13664,
+      "stars": 210775,
+      "forks": 13677,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
