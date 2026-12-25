@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-25T00:47:22.797Z",
+  "updated": "2026-12-25T07:09:53.817Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "url": "https://github.com/Leonxlnx/cinetic",
       "avatarUrl": "https://github.com/Leonxlnx.png",
-      "stars": 12321,
-      "forks": 766,
+      "stars": 12505,
+      "forks": 780,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "url": "https://github.com/deepseek-ai/3FS",
       "avatarUrl": "https://github.com/deepseek-ai.png",
-      "stars": 12697,
-      "forks": 1330,
+      "stars": 12734,
+      "forks": 1335,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
       "avatarUrl": "https://github.com/fastrepl.png",
-      "stars": 14173,
-      "forks": 1052,
+      "stars": 14305,
+      "forks": 1056,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "url": "https://github.com/Ray-lea/Argus",
       "avatarUrl": "https://github.com/Ray-lea.png",
-      "stars": 36125,
-      "forks": 1174,
+      "stars": 36519,
+      "forks": 1186,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Rune: Native UI framework",
       "url": "https://github.com/anomalyco/rune",
       "avatarUrl": "https://github.com/anomalyco.png",
-      "stars": 14470,
-      "forks": 660,
+      "stars": 14532,
+      "forks": 668,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
