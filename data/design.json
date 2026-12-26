@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-25T23:54:55.196Z",
+  "updated": "2026-12-26T03:36:57.445Z",
   "count": 7,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "url": "https://github.com/Leonxlnx/cinetic",
       "avatarUrl": "https://github.com/Leonxlnx.png",
-      "stars": 12902,
-      "forks": 801,
+      "stars": 13046,
+      "forks": 812,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "url": "https://github.com/deepseek-ai/3FS",
       "avatarUrl": "https://github.com/deepseek-ai.png",
-      "stars": 12806,
-      "forks": 1343,
+      "stars": 12816,
+      "forks": 1344,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
       "avatarUrl": "https://github.com/fastrepl.png",
-      "stars": 14453,
-      "forks": 1061,
+      "stars": 14490,
+      "forks": 1067,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "url": "https://github.com/Ray-lea/Argus",
       "avatarUrl": "https://github.com/Ray-lea.png",
-      "stars": 37319,
-      "forks": 1211,
+      "stars": 37496,
+      "forks": 1221,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Rune: Native UI framework",
       "url": "https://github.com/anomalyco/rune",
       "avatarUrl": "https://github.com/anomalyco.png",
-      "stars": 14674,
-      "forks": 677,
+      "stars": 14702,
+      "forks": 682,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "url": "https://github.com/1jehuang/jcode",
       "avatarUrl": "https://github.com/1jehuang.png",
-      "stars": 24091,
-      "forks": 2809,
+      "stars": 24111,
+      "forks": 2814,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -90,8 +90,8 @@
       "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "avatarUrl": "https://github.com/Jakubantalik.png",
-      "stars": 8042,
-      "forks": 374,
+      "stars": 8063,
+      "forks": 375,
       "todayStars": 0,
       "language": "HTML",
       "topics": []
