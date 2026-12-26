@@ -2,22 +2,8 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-26T10:35:25.989Z",
-  "count": 1,
-  "repos": [
-    {
-      "fullName": "pydantic/monty",
-      "owner": "pydantic",
-      "name": "monty",
-      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "url": "https://github.com/pydantic/monty",
-      "avatarUrl": "https://github.com/pydantic.png",
-      "stars": 10356,
-      "forks": 616,
-      "todayStars": 0,
-      "language": "Rust",
-      "topics": []
-    }
-  ],
+  "updated": "2026-12-26T16:38:30.117Z",
+  "count": 0,
+  "repos": [],
   "error": null
 }
