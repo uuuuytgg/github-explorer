@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-26T23:50:32.454Z",
+  "updated": "2026-12-27T03:05:56.370Z",
   "count": 6,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "avatarUrl": "https://github.com/nextlevelbuilder.png",
-      "stars": 172961,
-      "forks": 17949,
+      "stars": 173101,
+      "forks": 17960,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "avatarUrl": "https://github.com/kalil0321.png",
-      "stars": 12845,
-      "forks": 1182,
+      "stars": 13040,
+      "forks": 1195,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
       "url": "https://github.com/alibaba/open-code-review",
       "avatarUrl": "https://github.com/alibaba.png",
-      "stars": 61875,
-      "forks": 4793,
+      "stars": 61941,
+      "forks": 4797,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "url": "https://github.com/future-agi/future-agi",
       "avatarUrl": "https://github.com/future-agi.png",
-      "stars": 6465,
-      "forks": 799,
+      "stars": 6530,
+      "forks": 804,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "avatarUrl": "https://github.com/sergebulaev.png",
-      "stars": 7255,
-      "forks": 1118,
+      "stars": 7338,
+      "forks": 1122,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -77,8 +77,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "url": "https://github.com/opendatalab/MinerU",
       "avatarUrl": "https://github.com/opendatalab.png",
-      "stars": 86288,
-      "forks": 7065,
+      "stars": 86419,
+      "forks": 7070,
       "todayStars": 0,
       "language": "Python",
       "topics": []
