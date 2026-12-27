@@ -2,8 +2,8 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-27T16:56:16.292Z",
-  "count": 4,
+  "updated": "2026-12-27T21:11:39.078Z",
+  "count": 5,
   "repos": [
     {
       "fullName": "Panniantong/Agent-Reach",
@@ -12,8 +12,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "avatarUrl": "https://github.com/Panniantong.png",
-      "stars": 126256,
-      "forks": 11435,
+      "stars": 126488,
+      "forks": 11455,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "avatarUrl": "https://github.com/sergebulaev.png",
-      "stars": 7793,
-      "forks": 1139,
+      "stars": 7935,
+      "forks": 1149,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,21 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "url": "https://github.com/opendatalab/MinerU",
       "avatarUrl": "https://github.com/opendatalab.png",
-      "stars": 86952,
-      "forks": 7096,
+      "stars": 87064,
+      "forks": 7100,
+      "todayStars": 0,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "fullName": "yushui2022/Moltskin-Browser",
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "avatarUrl": "https://github.com/yushui2022.png",
+      "stars": 1083,
+      "forks": 222,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -51,8 +64,8 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "url": "https://github.com/NVIDIA/warp",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 7917,
-      "forks": 823,
+      "stars": 8015,
+      "forks": 831,
       "todayStars": 0,
       "language": "Python",
       "topics": []

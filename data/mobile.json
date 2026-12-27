@@ -2,7 +2,7 @@
   "category": "mobile",
   "label": "移动开发",
   "icon": "📱",
-  "updated": "2026-12-27T16:56:16.292Z",
+  "updated": "2026-12-27T21:11:39.078Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "url": "https://github.com/lusor-ai/lusor",
       "avatarUrl": "https://github.com/lusor-ai.png",
-      "stars": 1505,
-      "forks": 232,
+      "stars": 1631,
+      "forks": 241,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
