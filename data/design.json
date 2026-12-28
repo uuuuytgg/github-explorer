@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-28T00:59:48.156Z",
+  "updated": "2026-12-28T07:45:17.534Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "url": "https://github.com/Leonxlnx/cinetic",
       "avatarUrl": "https://github.com/Leonxlnx.png",
-      "stars": 14395,
-      "forks": 906,
+      "stars": 14731,
+      "forks": 932,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "url": "https://github.com/deepseek-ai/3FS",
       "avatarUrl": "https://github.com/deepseek-ai.png",
-      "stars": 12966,
-      "forks": 1357,
+      "stars": 13000,
+      "forks": 1361,
       "todayStars": 0,
       "language": "C++",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "url": "https://github.com/fastrepl/anarlog",
       "avatarUrl": "https://github.com/fastrepl.png",
-      "stars": 14914,
-      "forks": 1088,
+      "stars": 15008,
+      "forks": 1103,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "url": "https://github.com/Ray-lea/Argus",
       "avatarUrl": "https://github.com/Ray-lea.png",
-      "stars": 39974,
-      "forks": 1295,
+      "stars": 40606,
+      "forks": 1313,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "avatarUrl": "https://github.com/Jakubantalik.png",
-      "stars": 8377,
-      "forks": 394,
+      "stars": 8433,
+      "forks": 396,
       "todayStars": 0,
       "language": "HTML",
       "topics": []

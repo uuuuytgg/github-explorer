@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-28T00:59:48.156Z",
+  "updated": "2026-12-28T07:45:17.534Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
       "url": "https://github.com/yushui2022/Moltskin-Browser",
       "avatarUrl": "https://github.com/yushui2022.png",
-      "stars": 1162,
-      "forks": 226,
+      "stars": 1432,
+      "forks": 259,
       "todayStars": 0,
       "language": "Python",
       "topics": []
