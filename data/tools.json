@@ -2,8 +2,8 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-28T18:12:06.288Z",
-  "count": 5,
+  "updated": "2026-12-29T01:48:36.436Z",
+  "count": 6,
   "repos": [
     {
       "fullName": "thisnick/agent-wechat",
@@ -12,8 +12,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
       "url": "https://github.com/thisnick/agent-wechat",
       "avatarUrl": "https://github.com/thisnick.png",
-      "stars": 3326,
-      "forks": 1526,
+      "stars": 3652,
+      "forks": 1616,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -25,8 +25,21 @@
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "url": "https://github.com/NVIDIA/warp",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 8560,
-      "forks": 861,
+      "stars": 8715,
+      "forks": 871,
+      "todayStars": 0,
+      "language": "Python",
+      "topics": []
+    },
+    {
+      "fullName": "yushui2022/Moltskin-Browser",
+      "owner": "yushui2022",
+      "name": "Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "avatarUrl": "https://github.com/yushui2022.png",
+      "stars": 1721,
+      "forks": 288,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +51,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "avatarUrl": "https://github.com/Panniantong.png",
-      "stars": 128338,
-      "forks": 11587,
+      "stars": 128698,
+      "forks": 11607,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -51,8 +64,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "url": "https://github.com/opendatalab/MinerU",
       "avatarUrl": "https://github.com/opendatalab.png",
-      "stars": 88070,
-      "forks": 7146,
+      "stars": 88376,
+      "forks": 7166,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +77,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "avatarUrl": "https://github.com/sergebulaev.png",
-      "stars": 8712,
-      "forks": 1189,
+      "stars": 8965,
+      "forks": 1201,
       "todayStars": 0,
       "language": "Python",
       "topics": []
