@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2026-12-29T16:50:57.505Z",
+  "updated": "2026-12-29T22:30:03.627Z",
   "count": 1,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "url": "https://github.com/pbakaus/impeccable",
       "avatarUrl": "https://github.com/pbakaus.png",
-      "stars": 132716,
-      "forks": 8141,
+      "stars": 132946,
+      "forks": 8146,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
