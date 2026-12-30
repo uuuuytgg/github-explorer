@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-30T02:54:41.793Z",
+  "updated": "2026-12-30T10:01:07.512Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
       "url": "https://github.com/thisnick/agent-wechat",
       "avatarUrl": "https://github.com/thisnick.png",
-      "stars": 5258,
-      "forks": 2168,
+      "stars": 5657,
+      "forks": 2263,
       "todayStars": 0,
       "language": "Rust",
       "topics": []
@@ -22,11 +22,11 @@
       "fullName": "shinyobjectz/raea",
       "owner": "shinyobjectz",
       "name": "raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "url": "https://github.com/shinyobjectz/raea",
       "avatarUrl": "https://github.com/shinyobjectz.png",
-      "stars": 7988,
-      "forks": 605,
+      "stars": 8562,
+      "forks": 628,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "url": "https://github.com/infiniflow/ragflow",
       "avatarUrl": "https://github.com/infiniflow.png",
-      "stars": 96749,
-      "forks": 11862,
+      "stars": 96957,
+      "forks": 11885,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "avatarUrl": "https://github.com/Panniantong.png",
-      "stars": 130425,
-      "forks": 11707,
+      "stars": 130905,
+      "forks": 11729,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 360984,
-      "forks": 30550,
+      "stars": 361535,
+      "forks": 30588,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
