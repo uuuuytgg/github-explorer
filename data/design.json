@@ -2,7 +2,7 @@
   "category": "design",
   "label": "设计系统",
   "icon": "🎨",
-  "updated": "2026-12-30T17:38:51.951Z",
+  "updated": "2026-12-30T22:56:55.504Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "avatarUrl": "https://github.com/nextlevelbuilder.png",
-      "stars": 176465,
-      "forks": 18230,
+      "stars": 176598,
+      "forks": 18246,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "avatarUrl": "https://github.com/sergebulaev.png",
-      "stars": 9549,
-      "forks": 1227,
+      "stars": 9600,
+      "forks": 1230,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "avatarUrl": "https://github.com/anhao.png",
-      "stars": 13325,
-      "forks": 3390,
+      "stars": 13364,
+      "forks": 3392,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "avatarUrl": "https://github.com/BitterSecurity.png",
-      "stars": 31698,
-      "forks": 5565,
+      "stars": 32003,
+      "forks": 5627,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "url": "https://github.com/Leonxlnx/cinetic",
       "avatarUrl": "https://github.com/Leonxlnx.png",
-      "stars": 16262,
-      "forks": 1046,
+      "stars": 16346,
+      "forks": 1050,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
