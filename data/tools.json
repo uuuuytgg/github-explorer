@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2026-12-31T11:20:00.835Z",
+  "updated": "2026-12-31T18:54:09.721Z",
   "count": 5,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 363043,
-      "forks": 30690,
+      "stars": 363433,
+      "forks": 30729,
       "todayStars": 0,
       "language": "Shell",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
       "avatarUrl": "https://github.com/KeygraphHQ.png",
-      "stars": 55744,
-      "forks": 6584,
+      "stars": 55900,
+      "forks": 6602,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "url": "https://github.com/opendatalab/MinerU",
       "avatarUrl": "https://github.com/opendatalab.png",
-      "stars": 90191,
-      "forks": 7248,
+      "stars": 90419,
+      "forks": 7262,
       "todayStars": 0,
       "language": "Python",
       "topics": []
@@ -51,8 +51,8 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "url": "https://github.com/shinyobjectz/raea",
       "avatarUrl": "https://github.com/shinyobjectz.png",
-      "stars": 8930,
-      "forks": 656,
+      "stars": 9307,
+      "forks": 674,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,8 +64,8 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "url": "https://github.com/hatchet-dev/hatchet",
       "avatarUrl": "https://github.com/hatchet-dev.png",
-      "stars": 8589,
-      "forks": 587,
+      "stars": 8689,
+      "forks": 592,
       "todayStars": 0,
       "language": "Go",
       "topics": []
