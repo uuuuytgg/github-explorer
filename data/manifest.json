@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-31T03:16:01.814Z",
+  "updated": "2026-12-31T11:20:00.835Z",
   "categories": {
     "trending": {
       "label": "热门趋势",
       "icon": "🔥",
-      "count": 16
+      "count": 11
     },
     "newest": {
       "label": "本周新星",
       "icon": "🆕",
-      "count": 13
+      "count": 14
     },
     "ai": {
       "label": "AI & LLM",
       "icon": "🤖",
-      "count": 14
+      "count": 9
     },
     "design": {
       "label": "设计系统",
       "icon": "🎨",
-      "count": 5
+      "count": 6
     },
     "tools": {
       "label": "开发工具",
       "icon": "🛠",
-      "count": 6
+      "count": 5
     },
     "mobile": {
       "label": "移动开发",
@@ -34,7 +34,7 @@
     "security": {
       "label": "安全研究",
       "icon": "🔐",
-      "count": 3
+      "count": 2
     }
   }
 }
