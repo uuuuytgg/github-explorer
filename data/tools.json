@@ -2,7 +2,7 @@
   "category": "tools",
   "label": "开发工具",
   "icon": "🛠",
-  "updated": "2027-01-01T04:39:19.297Z",
+  "updated": "2027-01-01T13:10:36.181Z",
   "count": 5,
   "repos": [
     {
@@ -12,10 +12,23 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "url": "https://github.com/mattpocock/skills",
       "avatarUrl": "https://github.com/mattpocock.png",
-      "stars": 363735,
-      "forks": 30756,
+      "stars": 364152,
+      "forks": 30807,
       "todayStars": 0,
       "language": "Shell",
+      "topics": []
+    },
+    {
+      "fullName": "t8y2/motty",
+      "owner": "t8y2",
+      "name": "motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "url": "https://github.com/t8y2/motty",
+      "avatarUrl": "https://github.com/t8y2.png",
+      "stars": 6604,
+      "forks": 607,
+      "todayStars": 0,
+      "language": "Go",
       "topics": []
     },
     {
@@ -25,34 +38,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
       "avatarUrl": "https://github.com/KeygraphHQ.png",
-      "stars": 56069,
-      "forks": 6619,
-      "todayStars": 0,
-      "language": "TypeScript",
-      "topics": []
-    },
-    {
-      "fullName": "opendatalab/MinerU",
-      "owner": "opendatalab",
-      "name": "MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
-      "avatarUrl": "https://github.com/opendatalab.png",
-      "stars": 90696,
-      "forks": 7279,
-      "todayStars": 0,
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "fullName": "shinyobjectz/raea",
-      "owner": "shinyobjectz",
-      "name": "raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "url": "https://github.com/shinyobjectz/raea",
-      "avatarUrl": "https://github.com/shinyobjectz.png",
-      "stars": 9732,
-      "forks": 697,
+      "stars": 56213,
+      "forks": 6629,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -64,10 +51,23 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "url": "https://github.com/hatchet-dev/hatchet",
       "avatarUrl": "https://github.com/hatchet-dev.png",
-      "stars": 8812,
-      "forks": 601,
+      "stars": 8926,
+      "forks": 609,
       "todayStars": 0,
       "language": "Go",
+      "topics": []
+    },
+    {
+      "fullName": "NVIDIA/SkillEvaluator",
+      "owner": "NVIDIA",
+      "name": "SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "avatarUrl": "https://github.com/NVIDIA.png",
+      "stars": 5459,
+      "forks": 490,
+      "todayStars": 0,
+      "language": "Python",
       "topics": []
     }
   ],
