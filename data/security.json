@@ -2,7 +2,7 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2027-01-01T13:10:36.181Z",
+  "updated": "2027-01-01T20:49:47.223Z",
   "count": 3,
   "repos": [
     {
@@ -12,8 +12,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "url": "https://github.com/KeygraphHQ/shannon",
       "avatarUrl": "https://github.com/KeygraphHQ.png",
-      "stars": 56213,
-      "forks": 6629,
+      "stars": 56383,
+      "forks": 6648,
       "todayStars": 0,
       "language": "TypeScript",
       "topics": []
@@ -25,8 +25,8 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "url": "https://github.com/google/osv-scanner",
       "avatarUrl": "https://github.com/google.png",
-      "stars": 12412,
-      "forks": 969,
+      "stars": 12566,
+      "forks": 973,
       "todayStars": 0,
       "language": "Go",
       "topics": []
@@ -38,8 +38,8 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 5459,
-      "forks": 490,
+      "stars": 5740,
+      "forks": 508,
       "todayStars": 0,
       "language": "Python",
       "topics": []
