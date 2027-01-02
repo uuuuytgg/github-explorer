@@ -2,35 +2,9 @@
   "category": "security",
   "label": "安全研究",
   "icon": "🔐",
-  "updated": "2027-01-02T08:30:59.511Z",
-  "count": 3,
+  "updated": "2027-01-02T15:49:02.784Z",
+  "count": 2,
   "repos": [
-    {
-      "fullName": "KeygraphHQ/shannon",
-      "owner": "KeygraphHQ",
-      "name": "shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "avatarUrl": "https://github.com/KeygraphHQ.png",
-      "stars": 56594,
-      "forks": 6664,
-      "todayStars": 0,
-      "language": "TypeScript",
-      "topics": []
-    },
-    {
-      "fullName": "google/osv-scanner",
-      "owner": "google",
-      "name": "osv-scanner",
-      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
-      "url": "https://github.com/google/osv-scanner",
-      "avatarUrl": "https://github.com/google.png",
-      "stars": 12759,
-      "forks": 985,
-      "todayStars": 0,
-      "language": "Go",
-      "topics": []
-    },
     {
       "fullName": "NVIDIA/SkillEvaluator",
       "owner": "NVIDIA",
@@ -38,10 +12,23 @@
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "avatarUrl": "https://github.com/NVIDIA.png",
-      "stars": 6085,
-      "forks": 532,
+      "stars": 6331,
+      "forks": 543,
       "todayStars": 0,
       "language": "Python",
+      "topics": []
+    },
+    {
+      "fullName": "monicahq/monica",
+      "owner": "monicahq",
+      "name": "monica",
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "url": "https://github.com/monicahq/monica",
+      "avatarUrl": "https://github.com/monicahq.png",
+      "stars": 26800,
+      "forks": 2740,
+      "todayStars": 0,
+      "language": "PHP",
       "topics": []
     }
   ],
